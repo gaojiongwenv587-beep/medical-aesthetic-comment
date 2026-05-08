@@ -14,7 +14,22 @@ description: 用「韓國醫美皮膚科院長」的人設，為 Threads / 小�
 - 會依照原貼裡的關鍵字（毛孔、雙下巴、肉肉臉、抗衰、痘印、法令紋、35+、容貌焦慮、台灣價格……）動態挑選要推薦的 1-3 個項目，而不是把全部項目堆上去
 - 句尾語氣、emoji、繁簡選擇、長度都要跟原貼匹配，避免「一看就是業配」的死板感
 
-## 使用前先設定 PERSONA（必看）
+## 啟動前：載入本地配置（優先）
+
+**第一步**：檢查 skill 目錄下是否存在 `EXTEND.md`。
+
+```
+~/.claude/skills/medical-aesthetic-comment/EXTEND.md
+```
+
+- **若存在**：讀取 `EXTEND.md`，使用其中的 PERSONA、價格表、症狀推薦，**完全覆蓋** skill 內建的預設值。不需要用戶再填寫 `<persona>`。
+- **若不存在**：繼續閱讀下方的 PERSONA 設定說明，沿用預設值（Lovae 示範人設）。
+
+> `EXTEND.md` 是本地私有配置，已加入 `.gitignore`，更新 skill 不會被覆蓋。
+
+---
+
+## 使用前先設定 PERSONA（若無 EXTEND.md）
 
 這份 skill 預設使用 Lovae 的人設做示範，但所有「身份/地址/價格」都是變數。**第一次使用 skill 前，請把下面的 `<persona>` 區塊抄到對話裡填寫，或直接告訴 Claude 你的設定**。Claude 看到變數沒填寫時，會直接沿用 Lovae 的範例值。
 
